@@ -1,0 +1,6 @@
+{
+  "name": "TUX BoX 3D",
+  "description": "Параметричний 3D-конструктор корпусів і коробок для 3D-друку з кришками, кріпленнями, отворами, перегородками та експортом у STL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
